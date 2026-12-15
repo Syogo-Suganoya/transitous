@@ -56,7 +56,8 @@
         {
             "name": "OSEA-Famagusta",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-osea~famagusta~cy"
+            "transitland-atlas-id": "f-osea~famagusta~cy",
+            "fix": true
         },
         {
             "name": "OSEA-Famagusta",
