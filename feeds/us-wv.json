@@ -19,7 +19,8 @@
         {
             "name": "beckley",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-beckley~wv~us"
+            "transitland-atlas-id": "f-beckley~wv~us",
+            "fix": true
         },
         {
             "name": "beckley",
