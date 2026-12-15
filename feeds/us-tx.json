@@ -13,7 +13,8 @@
         },
         {
             "name": "dallas-area-rapidtransit",
-            "type": "http",
+            "type": "url",
+            "spec": "gtfs-rt",
             "url": "https://birch.catenarymaps.org/gtfs_rt?feed_id=f-9vg-dart~rt~catenary~unwire&feed_type=trip"
         },
         {
