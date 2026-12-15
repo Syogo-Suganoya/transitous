@@ -38,7 +38,9 @@
         {
             "name": "LexingtonMA",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-lexpress~lexington~ma"
+            "transitland-atlas-id": "f-lexpress~lexington~ma",
+            "skip": true,
+            "skip-reason": "Feed expired, no current source found"
         },
         {
             "name": "Massport",
