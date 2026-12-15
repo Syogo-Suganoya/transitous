@@ -77,7 +77,8 @@
         {
             "name": "knoxville",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-dnkk-knoxvilleareatransit"
+            "transitland-atlas-id": "f-dnkk-knoxvilleareatransit",
+            "fix": true
         },
         {
             "name": "knoxville",
