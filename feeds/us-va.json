@@ -37,7 +37,8 @@
         {
             "name": "bay-transit",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-bay~transit~va"
+            "transitland-atlas-id": "f-bay~transit~va",
+            "use-gtfsclean": false
         },
         {
             "name": "blacksburgtransit",

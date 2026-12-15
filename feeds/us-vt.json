@@ -38,7 +38,8 @@
         {
             "name": "thebus",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-drs-thebus~vt~us"
+            "transitland-atlas-id": "f-drs-thebus~vt~us",
+            "use-gtfsclean": false
         },
         {
             "name": "thebus",
@@ -55,7 +56,8 @@
         {
             "name": "dvtamoover",
             "type": "transitland-atlas",
-            "transitland-atlas-id": "f-drsh-dvtamoover~vt~us"
+            "transitland-atlas-id": "f-drsh-dvtamoover~vt~us",
+            "use-gtfsclean": false
         },
         {
             "name": "dvtamoover",
